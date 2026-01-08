@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Development files
+*.log
+.DS_Store
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test files
+test/
+tests/
+*.test.js
+*.spec.js
+
+# Documentation (optional - you might want to include README)
+# README.md
+
+# Git
+.git/
+.gitignore
+

@@ -1,0 +1,46 @@
+{
+  "name": "@saleem-group/attendance-sync-core",
+  "version": "1.0.0",
+  "description": "Core attendance sync functions for syncing biometric attendance data from local database to online API",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "syncAttendance.js",
+    "syncDateRange.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "attendance",
+    "sync",
+    "biometric",
+    "mssql",
+    "database",
+    "essl",
+    "attendance-sync"
+  ],
+  "author": "Veeyaa Innovatives",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saleem-group/attendance-sync-core.git"
+  },
+  "bugs": {
+    "url": "https://github.com/saleem-group/attendance-sync-core/issues"
+  },
+  "homepage": "https://github.com/saleem-group/attendance-sync-core#readme",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "moment": "^2.30.1",
+    "mssql": "^11.0.1"
+  },
+  "peerDependencies": {
+    "dotenv": "^16.5.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
