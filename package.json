@@ -1,5 +1,5 @@
 {
-  "name": "@saleem-group/attendance-sync-core",
+  "name": "@veeyaainnovatives/attendance-sync-core",
   "version": "1.0.0",
   "description": "Core attendance sync functions for syncing biometric attendance data from local database to online API",
   "main": "index.js",
@@ -25,12 +25,12 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/saleem-group/attendance-sync-core.git"
+    "url": "https://github.com/npmveeyaa/attendance-sync-core.git"
   },
   "bugs": {
-    "url": "https://github.com/saleem-group/attendance-sync-core/issues"
+    "url": "https://github.com/npmveeyaa/attendance-sync-core/issues"
   },
-  "homepage": "https://github.com/saleem-group/attendance-sync-core#readme",
+  "homepage": "https://github.com/npmveeyaa/attendance-sync-core#readme",
   "dependencies": {
     "axios": "^1.9.0",
     "moment": "^2.30.1",

@@ -1,4 +1,4 @@
-# @saleem-group/attendance-sync-core
+# @veeyaainnovatives/attendance-sync-core
 
 Core attendance sync functions for syncing biometric attendance data from local database to online API.
 
